@@ -58,7 +58,7 @@ Git · GitHub · Linux · Arduino
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=behlulalar&hide_border=true&border_radius=12&background=0F172A&ring=6366F1&fire=A5B4FC&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=A5B4FC&sideLabels=94A3B8&dates=64748B&refresh=1" alt="GitHub streak stats" />
+<img src="https://streak-stats.demolab.com?user=behlulalar&timezone=Europe/Istanbul&hide_border=true&border_radius=12&background=0F172A&ring=6366F1&fire=A5B4FC&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=A5B4FC&sideLabels=94A3B8&dates=64748B&refresh=1" alt="GitHub streak stats" />
 
 </div>
 
